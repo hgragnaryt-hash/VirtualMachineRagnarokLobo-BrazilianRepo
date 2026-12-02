@@ -1,0 +1,5 @@
+# Núcleo da VM + interface: NENHUMA dependência externa de runtime.
+# Tkinter vem com o Python (biblioteca padrão).
+#
+# Para gerar o .exe standalone (somente ferramenta de build, não runtime):
+pyinstaller>=6.0
