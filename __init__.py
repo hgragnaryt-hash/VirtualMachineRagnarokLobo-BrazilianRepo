@@ -1,1 +1,5 @@
-"""Testes do núcleo da VM."""
+"""Programas de exemplo embutidos."""
+
+from .examples import Example, EXAMPLES
+
+__all__ = ["Example", "EXAMPLES"]
